@@ -166,7 +166,7 @@ http_archive(
 
 git_repository(
     name = "devinfra",
-    commit = "eb1df17125c319a766b9a2fe249d7219c374b647",
+    commit = "11fa17f8e7ba38734d6f91c575b3878b9afadc27",
     remote = "https://github.com/angular/dev-infra.git",
 )
 
