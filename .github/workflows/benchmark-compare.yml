@@ -38,7 +38,7 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - uses: angular/dev-infra/github-actions/bazel/configure-remote@eb1df17125c319a766b9a2fe249d7219c374b647
+      - uses: angular/dev-infra/github-actions/bazel/configure-remote@11fa17f8e7ba38734d6f91c575b3878b9afadc27
         with:
           bazelrc: ./.bazelrc.user
 

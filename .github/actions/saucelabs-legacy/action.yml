@@ -5,9 +5,9 @@ runs:
   using: 'composite'
   steps:
     - name: Setup Bazel
-      uses: angular/dev-infra/github-actions/bazel/setup@eb1df17125c319a766b9a2fe249d7219c374b647
+      uses: angular/dev-infra/github-actions/bazel/setup@11fa17f8e7ba38734d6f91c575b3878b9afadc27
     - name: Setup Saucelabs Variables
-      uses: angular/dev-infra/github-actions/saucelabs@eb1df17125c319a766b9a2fe249d7219c374b647
+      uses: angular/dev-infra/github-actions/saucelabs@11fa17f8e7ba38734d6f91c575b3878b9afadc27
     - name: Starting Saucelabs tunnel service
       shell: bash
       run: ./tools/saucelabs/sauce-service.sh run &
