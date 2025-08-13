@@ -61,6 +61,8 @@ export const GLOBAL_PUBLISH_EXPANDO_KEY = 'ng';
 // Have included the typings to have type safety when working with editors that support it (VSCode).
 interface NgGlobalPublishUtils {
   ɵgetLoadedRoutes(route: any): any;
+  ɵnavigateByUrl(router: any, url: string): any;
+  ɵgetRouterInstance(injector: any): any;
 }
 
 const globalUtilsFunctions = {
