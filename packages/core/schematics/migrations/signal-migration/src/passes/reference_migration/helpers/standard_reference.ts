@@ -136,7 +136,7 @@ export function migrateStandardTsReference(
             new TextUpdate({
               position: replaceNode.getStart(),
               end: replaceNode.getEnd(),
-              toInsert,
+              toInsert: toInsert!,
             }),
           ),
         );
